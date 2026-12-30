@@ -44,6 +44,11 @@
 <img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sgs98&amp;theme=github-light&amp;hide_border=true"/>
 </picture>
 
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sgs98/sgs98/output/github-snake-dark.svg"/>
+<img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/sgs98/sgs98/output/github-snake.svg"/>
+</picture>
+
 ---
 
 <div align="center"><sub>SGS98 · BUILD SOMETHING THAT MATTERS.</sub></div>
